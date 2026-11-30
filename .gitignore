@@ -1,0 +1,10 @@
+venv/
+venv - Copy/
+
+__pycache__/
+.vscode/
+
+*.pyc
+
+Desktop - Shortcut.lnk
+SCREENSHOTS.docx
