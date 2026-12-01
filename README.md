@@ -8,6 +8,7 @@ Deep learning-based application for brain tumor detection and segmentation using
 - CNN-based prediction
 - Medical image preprocessing
 - Accuracy visualization
+
 ## Technologies Used
 - Python
 - TensorFlow
@@ -16,6 +17,7 @@ Deep learning-based application for brain tumor detection and segmentation using
 - NumPy
 - Matplotlib
 - Tkinter
+  
 ## Project Structure
 ```text
 BrainTumor.py
@@ -23,10 +25,12 @@ Model/
 brain_tumor_dataset/
 testImages/
 ```
+
 ## Models Used
 - Convolutional Neural Network (CNN)
 - Brain Tumor Classification Model
 - Tumor Segmentation Model
+  
 ## How to Run
 1. Clone the repository:
 ```bash
@@ -44,11 +48,13 @@ pip install tensorflow keras opencv-python numpy matplotlib pillow
 ```bash
 python BrainTumor.py
 ```
+
 ## Future Improvements
 - Improve CNN model accuracy
 - Support additional medical image datasets
 - Enhanced user interface
 - Real-time prediction support
 - Advanced tumor segmentation techniques
+  
 ## Author
 **Rachana Kalluri**
