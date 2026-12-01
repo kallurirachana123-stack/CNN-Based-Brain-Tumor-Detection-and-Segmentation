@@ -1,4 +1,4 @@
-# CNN-Based-Brain-Tumor-Detection-and-Segmentation
+# Brain Tumor Detection and Segmentation with x-ray Images Using CNN 
 ## Overview
 Deep learning-based application for brain tumor detection and segmentation using Convolutional Neural Networks (CNN) with X-ray images.
 
